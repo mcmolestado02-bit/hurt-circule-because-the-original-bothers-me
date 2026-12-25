@@ -72,12 +72,12 @@
       "radius": 0
     },
     "rail-icon": {
-      "radius": 999,
+      "radius": 50,
       "border": 1,
       "border_colour": "#29252A"
     },
     "avatar": {
-      "radius": 999,
+      "radius": 50,
       "border": 1,
       "border_colour": "#9E263B"
     },
